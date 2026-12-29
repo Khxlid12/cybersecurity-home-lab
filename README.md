@@ -97,3 +97,34 @@ After rebooting, I confirmed that no failed services were reported and that VMwa
 Home lab setup completed: December 29, 2026.
 
 Additional cybersecurity and digital forensics projects are in progress or planned.
+## Lab Verification Screenshots
+
+### 1. SHA-256 Integrity Verification
+
+Verified that the downloaded Kali Purple ISO matched the official SHA-256 checksum.
+
+![SHA-256 Verification](Screenshots/01-SHA256-Verification.png)
+
+### 2. Kali Purple System Verification
+
+Confirmed the successful installation, hostname, and operating system version.
+
+![Kali System Verification](Screenshots/02-Kali-System-Verification.PNG)
+
+### 3. Network Connectivity Test
+
+Verified internet connectivity and DNS resolution with zero packet loss during testing.
+
+![Network Connectivity Test](Screenshots/03-Network-Connectivity-Test.png)
+
+### 4. System Health Verification
+
+Confirmed the running kernel version, VMware Tools installation, and zero failed system services.
+
+![System Health Verification](Screenshots/04-System-Health-Verification.png)
+
+### 5. Baseline Recovery Snapshot
+
+Created a clean recovery snapshot after installing, updating, and testing the virtual machine.
+
+![Baseline Snapshot](Screenshots/05-Baseline-Snapshot.png)

@@ -4,6 +4,24 @@
 
 I am a cybersecurity student at Utica University working toward a career in digital forensics. I built this personal cybersecurity home lab to develop practical skills in Linux administration, virtualization, network security, digital forensics, and defensive cybersecurity.
 
+## Digital Forensics Investigations
+
+### DF-001 — File Integrity and Tampering Detection
+
+**Completed:** December 29, 2026
+
+Conducted a simulated digital forensics investigation focused on preserving original evidence, verifying file integrity using SHA-256 hashing, detecting file modifications, and documenting forensic findings.
+
+**Skills demonstrated:**
+- Digital evidence preservation
+- SHA-256 hash verification
+- Working copy examination
+- File metadata and content analysis
+- Forensic report writing
+
+[View Full Investigation, Report, and Screenshots](Investigations/DF-001-File-Integrity/)
+
+
 ## Lab Environment
 
 | Component | Configuration |
